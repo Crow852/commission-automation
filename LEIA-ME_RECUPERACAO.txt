@@ -1,0 +1,18 @@
+Projeto recuperado a partir do ZIP enviado no ChatGPT.
+
+Arquivo atualizado:
+- envio_emails.py
+
+Correção aplicada:
+- Ajuste no header dos anexos para preservar nomes com acentos/caracteres especiais no Gmail.
+- Limpeza de caracteres inválidos no nome local dos arquivos baixados do Drive.
+
+Como rodar:
+1. Instale as dependências:
+   pip install -r requirements.txt
+
+2. Rode a automação principal:
+   python executar_tudo.py
+
+Observação:
+O projeto foi mantido o mais fiel possível ao ZIP original enviado.
